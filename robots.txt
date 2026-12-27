@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /descargas/
+Sitemap: https://mssabrina.com/sitemap.xml
