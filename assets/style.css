@@ -22,7 +22,8 @@ html { scroll-behavior: smooth }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.65 }
 img { max-width: 100%; height: auto; display: block }
 a { color: var(--purple-deep) }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px }
+.topbar :focus-visible, footer.site :focus-visible, .squiggles :focus-visible, .band-purple :focus-visible { outline-color: var(--yellow) }
 .wrap { max-width: 1120px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)) }
 .narrow { max-width: 760px }
 
@@ -51,7 +52,7 @@ nav.main { display: flex; flex-wrap: wrap; gap: .3rem }
 nav.main a { font-family: var(--font-head); font-weight: 700; font-size: .95rem; text-decoration: none; color: var(--ink); padding: .4rem .8rem; border-radius: 999px }
 nav.main a:hover { background: var(--yellow-soft) }
 nav.main a[aria-current="page"] { background: var(--purple); color: #fff }
-nav.main a.free { background: var(--pink); color: #fff }
+nav.main a.free { background: var(--pink-text); color: #fff }
 
 /* bands */
 .band { padding-block: clamp(2.5rem, 6vw, 4.5rem) }
@@ -68,7 +69,7 @@ nav.main a.free { background: var(--pink); color: #fff }
 .hero .lead { font-size: 1.15rem; font-weight: 600 }
 .hero-photo { border-radius: 50%; border: 8px solid #fff; box-shadow: 10px 10px 0 var(--pink); aspect-ratio: 1; object-fit: cover; width: min(420px, 100%); justify-self: center }
 
-.btn { display: inline-block; font-family: var(--font-head); font-weight: 800; font-size: 1rem; text-decoration: none; padding: .85rem 1.5rem; border-radius: 999px; border: 3px solid var(--ink); background: var(--pink); color: #fff; box-shadow: 4px 4px 0 var(--ink); cursor: pointer; transition: transform .12s }
+.btn { display: inline-block; font-family: var(--font-head); font-weight: 800; font-size: 1rem; text-decoration: none; padding: .85rem 1.5rem; border-radius: 999px; border: 3px solid var(--ink); background: var(--pink-text); color: #fff; box-shadow: 4px 4px 0 var(--ink); cursor: pointer; transition: transform .12s }
 .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink) }
 .btn.yellow { background: var(--yellow); color: var(--ink) }
 .btn.white { background: #fff; color: var(--ink) }
@@ -129,7 +130,7 @@ article.post p { white-space: pre-line; overflow-wrap: anywhere }
 /* pdf library */
 .pdfs { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) }
 .pdfs a { display: flex; gap: .7rem; align-items: center; padding: .8rem 1rem; border: 3px solid var(--ink); border-radius: 18px; text-decoration: none; color: var(--ink); background: #fff; font-weight: 600 }
-.pdfs a::before { content: "PDF"; font-family: var(--font-head); font-weight: 800; font-size: .75rem; background: var(--pink); color: #fff; border-radius: 8px; padding: .25rem .45rem }
+.pdfs a::before { content: "PDF"; font-family: var(--font-head); font-weight: 800; font-size: .75rem; background: var(--pink-text); color: #fff; border-radius: 8px; padding: .25rem .45rem }
 .thumbs { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) }
 .thumbs img { border-radius: 12px; border: 3px solid var(--ink); aspect-ratio: 3/4; object-fit: cover; width: 100%; background: #fff }
 
@@ -203,7 +204,7 @@ details[open] summary { margin-bottom: .8rem }
 /* About: collapsible story sections */
 details.section { padding: 0; overflow: hidden }
 details.section > summary { padding: 1rem 1.2rem; font-size: 1.1rem; list-style-position: inside }
-details.section[open] > summary { margin: 0; background: var(--yellow); border-bottom: 3px solid var(--ink) }
+details.section[open] > summary { margin: 0; color: var(--purple-deep); background: var(--yellow); border-bottom: 3px solid var(--ink) }
 .section-body { padding: 1.1rem 1.2rem; display: grid; gap: 1rem }
 .section-body .photo { max-height: 340px }
 .cast-long details { padding: .5rem .9rem; font-size: .95rem }
@@ -279,7 +280,7 @@ ol.how{margin:0;padding-left:1.4rem;display:grid;gap:.5rem;font-size:1.1rem}
 .color-card:nth-child(2) > img { object-fit: cover; background: #9400d4 }
 .color-card .stack { padding: 1.2rem 1.4rem 1.5rem }
 .pill { display: inline-block; justify-self: start; width: fit-content; font-family: Poppins, sans-serif; font-weight: 800; font-size: .85rem; color: #fff; padding: .25rem .8rem; border-radius: 999px }
-.pill.pink { background: var(--pink) } .pill.purple { background: #8a3ffc }
+.pill.pink { background: var(--pink-text) } .pill.purple { background: #8a3ffc }
 /* playful footer */
 footer.site { position: relative; margin-top: 30px }
 footer.site::before { content: ""; position: absolute; left: 0; right: 0; top: -28px; height: 30px; background: radial-gradient(circle at 20px 30px, var(--ink) 20px, transparent 21px) 0 0 / 40px 30px repeat-x }
@@ -335,11 +336,40 @@ footer.site .copy.wrap { opacity: .9 }
 @media (min-width: 1180px) { .hero .wrap { grid-template-columns: 1fr 1.15fr } }
 /* bigger hero text on computers */
 @media (min-width: 1180px) {
-  .hero .wrap { max-width: 1440px }
-  .hero-photo.wide { width: calc(100% + max(0px, (100vw - 1480px) / 2)) }
   .hero h1.display { font-size: clamp(3.6rem, 5vw, 5.6rem) }
   .hero .kicker.tagline { font-size: clamp(1.15rem, 1.4vw, 1.45rem) }
   .hero .lead { font-size: clamp(1.3rem, 1.5vw, 1.6rem) }
   .hero .stack > p:not(.lead) { font-size: clamp(1.1rem, 1.25vw, 1.3rem) }
   .hero .btn { font-size: 1.2rem; padding: 1rem 1.9rem }
 }
+/* slightly bigger header on computers */
+@media (min-width: 1000px) {
+  .topbar { font-size: 1.05rem }
+  .logo img { height: 92px }
+  nav.main a { font-size: 1.1rem; padding: .45rem .9rem }
+  .lang-toggle { font-size: 1.05rem; padding: .4rem 1.05rem }
+}
+@media (min-width: 1500px) {
+  .hero .wrap { max-width: 1440px }
+  .hero-photo.wide { width: calc(100% + max(0px, (100vw - 1480px) / 2)) }
+}
+
+/* accessibility: tagline text needs 4.5:1 on yellow */
+.kicker.tagline { color: var(--purple-deep) }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0 }
+/* accessibility: darker fills behind white text on the colored number circles and buttons */
+.num-bubble, .m-dot { background: color-mix(in srgb, var(--pc) 70%, #000) }
+.season-link .watch { color: color-mix(in srgb, var(--pc) 65%, #000) }
+.dl-num, .dl-btn { background: color-mix(in srgb, var(--gc) 70%, #000) }
+.soon { color: #a8215a }
+.steps li::before { color: var(--pink-text) }
+.dl-group { min-width: 0; overflow-wrap: anywhere }
+@media (max-width: 400px) { .dl-grid { grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)) } }
+/* balance: keep the hero title and buttons on the first screen of a laptop */
+@media (min-width: 1000px) and (max-width: 1499px) {
+  .hero h1.display { font-size: clamp(2.8rem, 3.9vw, 3.9rem) }
+  .hero .wrap { padding-block: 2rem 2.4rem }
+  .hero .stack { gap: .7rem }
+}
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 100; background: var(--ink); color: #fff; font-family: var(--font-head); font-weight: 700; padding: .6rem 1rem; border-radius: 10px }
+.skip-link:focus { top: 8px; outline: 3px solid var(--yellow) }
