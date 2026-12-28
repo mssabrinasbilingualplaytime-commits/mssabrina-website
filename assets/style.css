@@ -323,3 +323,13 @@ footer.site .copy.wrap { opacity: .9 }
 .videos.four { grid-template-columns: repeat(2, 1fr) }
 @media (min-width: 980px) { .videos.four { grid-template-columns: repeat(4, 1fr) } }
 @media (max-width: 560px) { .videos.four { grid-template-columns: 1fr } }
+
+/* pink titles on purple read poorly: yellow with a dark shadow there */
+.squiggles .display, .squiggles .kicker:not(.tagline), .band-purple .display, .band-purple .kicker:not(.tagline) { color: var(--yellow); text-shadow: 3px 3px 0 var(--ink), 5px 5px 0 var(--pink) }
+/* bigger hero picture */
+@media (min-width: 761px) {
+  .hero .wrap { grid-template-columns: 1.1fr 1fr }
+  .hero-photo.wide { width: calc(100% + max(0px, (100vw - 1160px) / 2)); max-width: none; justify-self: start }
+}
+@media (max-width: 760px) { .hero-photo.wide { width: 100% } }
+@media (min-width: 1180px) { .hero .wrap { grid-template-columns: 1fr 1.15fr } }
