@@ -161,7 +161,9 @@ footer.site ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .2
 /* mission, pillars, about prose */
 .bilingual { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem }
 .bilingual ul, .prose ul, .prose ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .3rem }
-.pillars { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) }
+.pillars { display: grid; gap: 1.2rem; grid-template-columns: repeat(2, 1fr) }
+@media (min-width: 980px) { .pillars { grid-template-columns: repeat(4, 1fr) } }
+@media (max-width: 560px) { .pillars { grid-template-columns: 1fr } }
 .pillar { background: #fff; border: 3px solid var(--ink); border-top: 14px solid var(--c); border-radius: 22px; overflow: hidden; display: grid; align-content: start }
 .pillar > img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-bottom: 3px solid var(--ink) }
 .pillar > .stack { padding: 1rem 1.2rem 1.2rem; gap: .5rem }

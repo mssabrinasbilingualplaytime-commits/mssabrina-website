@@ -117,7 +117,16 @@ What ages are these for? Perfect for kids ages 2 to 8.</p>
 </article></div></section>
 <section class="band squiggles"><div class="wrap signup">
   <div class="stack" style="color:#fff"><h2 class="en display">Free printables!</h2><h2 class="es display" lang="es">¡Imprimibles gratis!</h2><p class="en">Get all the free PDFs from the episodes.</p><p class="es" lang="es">Consigue todos los PDFs gratis de los episodios.</p></div>
-  <div class="signup-card"><script async data-uid="a4e47ed96a" src="https://ms-sabrina-s-bilingual-playtime.kit.com/a4e47ed96a/index.js"></script></div>
+  <div class="signup-card">
+    <p class="en"><strong>Get the free printables by email.</strong></p><p class="es" lang="es"><strong>Recibe los imprimibles gratis por email.</strong></p>
+    <form class="kit-form" action="https://app.kit.com/forms/10230845/subscriptions" method="post">
+      <input type="email" name="email_address" required autocomplete="email" placeholder="Your email / Tu email" aria-label="Email">
+      <button class="btn" type="submit"><span class="en">Send them to me</span><span class="es" lang="es">Envíamelos</span></button>
+    </form>
+    <p class="form-msg" hidden></p>
+    <small class="en">Check your inbox and confirm your email to get the downloads. Unsubscribe anytime.</small><small class="es" lang="es">Revisa tu correo y confirma tu email para recibir las descargas. Puedes darte de baja cuando quieras.</small>
+    <script>(function(s){var c=s.parentNode,f=c.querySelector('form'),m=c.querySelector('.form-msg');f.addEventListener('submit',function(e){e.preventDefault();var es=document.documentElement.classList.contains('lang-es');var b=f.querySelector('button');b.disabled=true;fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw r;m.textContent=es?'¡Gracias! Revisa tu correo y confirma tu email para recibir las descargas.':'Thank you! Check your inbox and confirm your email to get the downloads.';m.hidden=false;f.hidden=true}).catch(function(){f.submit()})})})(document.currentScript)</script>
+  </div>
 </div></section>
 </main>
 <footer class="site">
