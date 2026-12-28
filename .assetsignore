@@ -4,3 +4,10 @@ wrangler.jsonc
 .assetsignore
 .nojekyll
 CNAME
+worker.js
+package.json
+package-lock.json
+node_modules
+node_modules/**
+.wrangler
+.wrangler/**
