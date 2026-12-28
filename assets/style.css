@@ -318,3 +318,4 @@ footer.site .copy.wrap { opacity: .9 }
 .kicker:not(.tagline) { font-family: var(--font-display); font-weight: 400; text-transform: none; letter-spacing: .02em; color: var(--pink-text); text-shadow: 3px 3px 0 var(--yellow), 5px 5px 0 var(--ink); line-height: 1.1; font-size: clamp(2rem, 4.6vw, 3rem) }
 .kicker:not(.tagline):has(+ .display) { font-size: clamp(1.6rem, 3.4vw, 2.2rem) }
 .body .kicker { font-size: 1.5rem; text-shadow: 2px 2px 0 var(--yellow), 3px 3px 0 var(--ink) }
+.watch-where .chip { text-align: center }
