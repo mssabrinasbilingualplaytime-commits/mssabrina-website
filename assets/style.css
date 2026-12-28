@@ -270,7 +270,7 @@ ol.how{margin:0;padding-left:1.4rem;display:grid;gap:.5rem;font-size:1.1rem}
 .grid .yt{margin:0 0 .4rem}
 @media (min-width:800px){.course-how{grid-template-columns:1.7fr 1fr}}
 /* hero picture in landscape */
-.hero-photo.wide { border-radius: 28px; aspect-ratio: auto; width: min(520px, 100%); transform: rotate(1.5deg) }
+.hero-photo.wide { border-radius: 28px; aspect-ratio: auto; width: min(560px, 100%); transform: rotate(1.5deg) }
 /* coloring books */
 .coloring { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) }
 .color-card { background: #fff; border: 3px solid var(--ink); border-radius: 26px; overflow: hidden; box-shadow: 8px 8px 0 var(--ink); display: grid; grid-template-rows: auto 1fr }
