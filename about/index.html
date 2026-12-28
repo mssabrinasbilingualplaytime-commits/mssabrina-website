@@ -155,6 +155,22 @@
   <h2 class="en display">Let's work together!</h2><h2 class="es display" lang="es">¡Colaboremos!</h2>
   <p class="en">Are you an educator, school, organization, or brand that shares our mission? I'd love to hear from you.</p><p class="es" lang="es">¿Eres docente, colegio, organización o marca y compartes nuestra misión? Me encantaría saber de ti.</p>
   <p>Email: <a href="mailto:sabrina@mssabrina.com" style="color:var(--yellow)">sabrina@mssabrina.com</a></p>
+  <div class="signup-card contact-card">
+    <p class="en"><strong>Or send me a message here:</strong></p><p class="es" lang="es"><strong>O envíame un mensaje aquí:</strong></p>
+    <form class="contact-form" action="https://formsubmit.co/sabrina@mssabrina.com" method="post">
+      <input type="hidden" name="_subject" value="New message from mssabrina.com">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://mssabrina.com/about/?sent=1#contact">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <label><span class="en">Name</span><span class="es" lang="es">Nombre</span><input type="text" name="name" required autocomplete="name"></label>
+      <label><span class="en">Email</span><span class="es" lang="es">Email</span><input type="email" name="email" required autocomplete="email"></label>
+      <label><span class="en">Message</span><span class="es" lang="es">Mensaje</span><textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit"><span class="en">Send message</span><span class="es" lang="es">Enviar mensaje</span></button>
+    </form>
+    <p class="form-msg" id="sent-msg" hidden><span class="en">Thank you! Your message was sent. I'll reply soon.</span><span class="es" lang="es">¡Gracias! Tu mensaje se ha enviado. Te responderé pronto.</span></p>
+    <small class="en">I only use your details to reply. See the <a href="../privacy-policy/">privacy policy</a>.</small><small class="es" lang="es">Solo uso tus datos para responderte. Consulta la <a href="../privacy-policy/">política de privacidad</a>.</small>
+    <script>if(location.search.indexOf('sent=1')>-1){document.getElementById('sent-msg').hidden=false}</script>
+  </div>
 </div></section>
 </main>
 <footer class="site">
