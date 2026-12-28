@@ -6,6 +6,7 @@
   --purple: #8a4fd8;
   --purple-deep: #5b2aa6;
   --pink: #ec4a8b;
+  --pink-text: #d6336c;
   --aqua: #adedeb;
   --ink: #2b1b4a;
   --muted: #5d5370;
@@ -26,7 +27,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .narrow { max-width: 760px }
 
 h1, h2, h3 { font-family: var(--font-head); font-weight: 800; line-height: 1.15; text-wrap: balance; margin: 0 }
-.display { font-family: var(--font-display); font-weight: 400; letter-spacing: .02em; color: var(--pink); text-shadow: 3px 3px 0 var(--yellow), 5px 5px 0 var(--ink); line-height: 1.05 }
+.display { font-family: var(--font-display); font-weight: 400; letter-spacing: .02em; color: var(--pink-text); text-shadow: 3px 3px 0 var(--yellow), 5px 5px 0 var(--ink); line-height: 1.05 }
 h1.display { font-size: clamp(2.4rem, 6.5vw, 4.4rem) }
 h2.display { font-size: clamp(2rem, 4.6vw, 3rem) }
 h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem) }
@@ -313,3 +314,7 @@ footer.site .copy.wrap { opacity: .9 }
 .contact-form input, .contact-form textarea { font: inherit; padding: .75rem 1rem; border-radius: 16px; border: 3px solid var(--ink); background: #fff; color: var(--ink); width: 100%; box-sizing: border-box }
 .contact-form button { justify-self: start }
 .contact-card small a { color: inherit }
+/* section labels match the "Blog!" title style */
+.kicker:not(.tagline) { font-family: var(--font-display); font-weight: 400; text-transform: none; letter-spacing: .02em; color: var(--pink-text); text-shadow: 3px 3px 0 var(--yellow), 5px 5px 0 var(--ink); line-height: 1.1; font-size: clamp(2rem, 4.6vw, 3rem) }
+.kicker:not(.tagline):has(+ .display) { font-size: clamp(1.6rem, 3.4vw, 2.2rem) }
+.body .kicker { font-size: 1.5rem; text-shadow: 2px 2px 0 var(--yellow), 3px 3px 0 var(--ink) }
