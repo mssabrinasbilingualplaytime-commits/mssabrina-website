@@ -333,3 +333,13 @@ footer.site .copy.wrap { opacity: .9 }
 }
 @media (max-width: 760px) { .hero-photo.wide { width: 100% } }
 @media (min-width: 1180px) { .hero .wrap { grid-template-columns: 1fr 1.15fr } }
+/* bigger hero text on computers */
+@media (min-width: 1180px) {
+  .hero .wrap { max-width: 1440px }
+  .hero-photo.wide { width: calc(100% + max(0px, (100vw - 1480px) / 2)) }
+  .hero h1.display { font-size: clamp(3.6rem, 5vw, 5.6rem) }
+  .hero .kicker.tagline { font-size: clamp(1.15rem, 1.4vw, 1.45rem) }
+  .hero .lead { font-size: clamp(1.3rem, 1.5vw, 1.6rem) }
+  .hero .stack > p:not(.lead) { font-size: clamp(1.1rem, 1.25vw, 1.3rem) }
+  .hero .btn { font-size: 1.2rem; padding: 1rem 1.9rem }
+}
